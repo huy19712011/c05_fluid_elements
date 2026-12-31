@@ -15,6 +15,25 @@ qt_add_qml_module(appc05_fluid_elements
     URI c05_fluid_elements
     VERSION 1.0
     QML_FILES main.qml
+    animation/AnimationExample.qml
+    RESOURCES
+    animation/assets/background.png
+    animation/assets/background@2x.png
+    animation/assets/background_medium.png
+    animation/assets/background_medium@2x.png
+    animation/assets/box_blue.png
+    animation/assets/box_blue@2x.png
+    animation/assets/box_green.png
+    animation/assets/box_green@2x.png
+    animation/assets/box_red.png
+    animation/assets/box_red@2x.png
+    animation/assets/planet.png
+    animation/assets/rocket.png
+    animation/assets/rocket2.png
+    animation/assets/soccer_ball.png
+    animation/assets/soccer_shadow.png
+    animation/assets/ufo.png
+    animation/assets/ufo_background.png
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
